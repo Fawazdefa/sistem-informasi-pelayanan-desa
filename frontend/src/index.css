@@ -1,0 +1,55 @@
+
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Pengaturan halaman */
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+  background-color: #f4f7f4;
+  color: #26332b;
+}
+
+/* Elemen form mengikuti font aplikasi */
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+/* Tombol */
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+/* Gambar responsif */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Link */
+a {
+  color: inherit;
+}
+
+/* Elemen root React */
+#root {
+  min-height: 100vh;
+}

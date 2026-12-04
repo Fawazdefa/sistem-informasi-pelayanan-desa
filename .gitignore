@@ -1,0 +1,23 @@
+
+# Environment dan konfigurasi rahasia
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Hasil build
+dist/
+**/dist/
+
+# Log
+*.log
+npm-debug.log*
+
+# File editor dan sistem operasi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
