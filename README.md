@@ -266,8 +266,15 @@ Hasil build akan tersimpan pada folder `frontend/dist`.
 
 ## 11. Pengembang
 
-**Nama:** Muhammad Fathul Fawaz
+**Kelompok:** 2
 
-**Proyek:** Sistem Informasi Pelayanan Desa
+**Nama Proyek:** Sistem Informasi Pelayanan Desa
 
 **Jenis Proyek:** Full-Stack Web Application
+
+**Anggota Kelompok:**
+
+1. **Arhan Maulana Hidayat** — NIM 240511012
+2. **Ian Dwi Maulana** — NIM 240511146
+3. **Satria Nur Ikhsan** — NIM 240511199
+4. **Muhammad Fathul Fawaz** — NIM 240511201
